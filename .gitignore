@@ -1,0 +1,11 @@
+/doc/ai.txt
+/.env
+/.env.*
+/local-data/
+/backend/target/
+/ai-demo/target/
+/frontend/node_modules/
+/frontend/dist/
+*.log
+/deployment/DragonFruit-Windows-x64.zip
+/deployment/DragonFruit-Windows-Dev-x64.zip

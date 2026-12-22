@@ -1,0 +1,12 @@
+server:
+  address: 127.0.0.1
+  port: ${DFG_AI_PORT:8081}
+  error:
+    include-message: never
+dfg:
+  ai:
+    mode: ${DFG_AI_MODE:live}
+    config-file: ${DFG_AI_CONFIG_FILE:}
+    model: ${DFG_AI_MODEL:qwen-plus}
+    api-key: ${DFG_LLM_API_KEY:}
+    api-url: ${DFG_LLM_API_URL:https://dashscope.aliyuncs.com/compatible-mode/v1}

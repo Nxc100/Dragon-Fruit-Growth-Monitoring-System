@@ -1,0 +1,25 @@
+server:
+  address: 127.0.0.1
+  port: ${DFG_HTTP_PORT:8080}
+  error:
+    include-message: never
+spring:
+  datasource:
+    url: ${DFG_DB_URL:jdbc:mysql://127.0.0.1:3306/dragon_fruit_growth?connectionTimeZone=UTC&characterEncoding=UTF-8}
+    username: ${DFG_DB_USER:dfg_app}
+    password: ${DFG_DB_PASSWORD:}
+    hikari:
+      connection-init-sql: "SET time_zone = '+00:00'"
+  servlet:
+    multipart:
+      max-file-size: 2MB
+      max-request-size: 3MB
+  jackson:
+    time-zone: UTC
+mybatis-plus:
+  configuration:
+    call-setters-on-nulls: true
+dfg:
+  signing-secret: ${DFG_JWT_SECRET:}
+  avatar-dir: ${DFG_AVATAR_DIR:}
+  ai-base-url: ${DFG_AI_BASE_URL:http://127.0.0.1:8081}
